@@ -8,17 +8,22 @@
 ## Attendees
 People who attended:
 - Joshua Kelley
-- 
 - Michelle Hedrick
 
 ## Agenda Items
 
-•SRS progress update <br> •User Story update <br>• <br>• <br>• 
+| Item | Description |
+| --- | --- |
+| SRS progress update | |
+| User Story update | |
 
 
 ## Discussion Items
-•Discuss roles for completing SRS Document <br> •Create more User Stories <br>• Check SRS document before submitting<br>• <br>• 
-
+| Item | Who | Notes |
+| --- | --- | --- |
+Discuss roles for completing SRS Document | | |
+Create more User Stories | | | 
+Check SRS document before submitting | | |
 
 ## Action Items
 | Done? | Item | Responsible | Due Date |
