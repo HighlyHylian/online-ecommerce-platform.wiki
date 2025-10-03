@@ -2,7 +2,7 @@
 ## Meeting Information
 **Meeting Date/Time:** 09/24/2025, 4:50
 **Meeting Purpose:** Discuss progress on Diagrams
-**Meeting Location:** Butler 104
+**Meeting Location:** Old Main
 **Note Taker:** Joshua Kelley
 
 ## Attendees
